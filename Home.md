@@ -1,5 +1,5 @@
 Welcome to the LearnWebhookTest wiki!
 
-Life is hard, wonderful and unpredictable.
-Wonder where we head towards.
+Learning is great.
+It is like a vast sea.. you can never know enough!
 
